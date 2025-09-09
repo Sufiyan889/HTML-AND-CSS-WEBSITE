@@ -1,0 +1,362 @@
+body{
+    font-family: sans-serif;
+}
+.div1 img{
+    margin-left: 7pc;
+}
+.headandslides{
+    background-image: url(banner-bg1.jpg);
+}
+nav{
+    background-color: transparent;
+    position:sticky;
+}
+.nav1{
+    
+    margin-right: 8pc;}
+.sliderdiv{
+    margin-left: 28pc;
+}
+.sliderdiv h1,h3{
+    font-size: 60px;
+    font-weight: bolder;
+}
+.sliderdiv h3{
+    margin-left:4pc;
+}
+.sliderdiv button{
+    margin-top: 1pc;
+    margin-left: 10.5pc;
+    padding-right: 2.5pc;
+    padding-left: 2.5pc;
+    padding-bottom: 12px;
+    background-color: #ff2756f3;
+    padding-top: 12px;
+}
+.sliderdiv button:hover{
+    background-color: transparent;
+    color: black;
+}
+.imagesec{
+    margin-left: 22pc;
+}
+.imagesec h1{
+    font-size: 50px;
+    font-weight: 700;
+    margin-left: 10pc;
+}
+.imagesec p{
+    margin-left: -5pc;
+    margin-right: 10pc;
+    color: #666666;
+    font-weight: 600;
+}
+.images .box h6{
+    margin-left: 1pc;
+    font-size: 13px;
+    color: black;
+}
+.images .box{
+    display: flex;
+    margin-left: 16pc;
+    background-color: rgb(247, 189, 0);
+    box-shadow: 5px 10px #88888844;
+    padding-top: 13px;
+    padding-bottom: 9px;
+    margin-bottom: 1pc;
+    margin-right: 11pc;
+    
+}
+.about button:hover{
+    background-color: #dc3545;
+    border-color: transparent;
+    color: white;
+}
+.about button{
+    background-color: transparent;
+    color: #000;
+    font-family: "Roboto", sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 46px;
+    padding: 0 40px;
+    outline: none !important;
+    text-align: center;
+    text-transform: capitalize;
+    border: 2px solid #90acd1;
+    border-radius: 50px;
+}
+.about h1{
+    font-size: 48px;
+    font-weight: 750; 
+    color: #222222;
+}
+.reviews{
+    background-image: url(testi-bg.jpg) ;
+}
+.reviews ul{
+    list-style: none;
+    display: flex;
+    margin-left: 5.6pc;
+    margin-top: -1pc;
+}
+.reviews p{
+    margin-top: -2.5pc;
+    margin-left: 7.5pc;
+    font-size: 24px;
+    font-weight: 400;
+    font-style: italic;
+    color: #777777;
+}
+.reviews h4{
+    margin-left: 7.8pc;
+     margin-top: 1.3pc; 
+     font-size: 21px; 
+    font-weight: 700;
+}
+.boximages{
+    background-color: white;
+    margin-right: 7pc;
+    margin-left: 55pc;
+    margin-top: -18pc;
+    padding-bottom: 7pc;
+}
+.newsletter{
+     padding-left: 27pc;
+     background-image: url(newsletter-bg.jpg);
+     color: white;
+     padding-bottom: 10pc;
+}
+.newsletter h1{
+    padding-top: 5pc;
+    margin-top: 6pc;
+    font-size: 48px;
+    font-weight: 700;
+}
+
+.newsletter p{
+    color: black;
+    font-size: 15px;
+    padding-right: 23pc;
+    margin-top: 8px;
+    margin-left: -6pc;
+    padding-left: 5pc;
+}
+.newsletter input{
+    width: 35pc;
+    margin-top: 4pc;
+    border-radius: 30pc;
+    padding-top: 0.8pc;
+    padding-bottom: 0.8pc;
+    margin-left: -2pc;
+    background-color: white;
+    border: none;
+}
+.newsletter button{
+    border-radius: 50px;
+    height: 40px;
+    font-weight: 500;
+    padding-left: 2pc;
+    padding-right: 2pc;
+    background-color: #ffd200;
+    border: none;
+    margin-left: -9pc;
+
+}
+.footer{
+    background-color: rgb(255, 196, 0);
+}
+.content{
+    padding-left: 41pc;
+    padding-top: 8pc;
+    padding-bottom: 9pc;
+}
+.content h4{
+    font-size: 21px;
+    color: black;
+    font-weight: 700;
+    margin-top: 3pc;
+    margin-left: -1pc;
+}
+.content ul{
+    list-style: none;
+    display: flex;
+    margin-left: -8pc;
+    margin-top: 2pc;
+}
+.content p{
+    font-size: 14px;
+    font-weight: 700;
+     color: black;  
+     margin-top: 3pc;
+     margin-left: -12pc;
+}
+@media only screen and (max-width: 650px) {
+
+  .nav1{
+    background-color: rgb(255, 0, 76);
+    margin-right: 0pc;
+  }
+  .nav1 img{
+    margin-left: -6px;
+    height: 4pc;
+  } 
+ .sliderdiv{
+    background-color: white;
+    margin-left: 1pc;
+    margin-right: 1pc;
+    padding-bottom: 2pc;
+    padding-top: 2pc;
+ }
+ .sliderdiv h1{
+    margin-left: 6pc;
+    padding-right: 13pc;
+    font-size: 40px;
+ }
+ .sliderdiv h3{
+    margin-left: 3pc;
+ }
+ .sliderdiv .h1letter{
+    margin-left: 2pc;
+ }
+ .sliderdiv button{
+    margin-left: 7pc;
+ }
+ .imagesec h1{
+    margin-left: -19pc;
+ }
+ .imagesec p{
+    margin-left: -19.5pc;
+    margin-right: 1pc;
+ }
+ .images .box{
+    margin-left: -13pc;
+    padding-right: 36pc;  
+    padding-bottom: 1pc;
+ }
+
+ .workimg1{
+    width: 359px;
+    height: 347px;
+ }
+ .workimg2{
+    margin-top: 2pc;
+    margin-left: -19pc;
+    width: 359px;
+    height: 347px;
+ }
+ .workimg3{
+    margin-top: 37pc;
+    margin-left: -55pc;
+    width: 359px;
+    height: 347px;
+ }
+ .workimg5{
+    margin-top: 18pc;
+    margin-left: -37pc;
+    width: 359px;
+    height: 164px;
+ }
+ .workimg4{
+    width: 359px;
+    height: 164px;
+ }
+ .workimg6{
+    margin-top: 6pc;
+    margin-left: 23.5pc;
+    width: 359px;
+    height: 346px;
+ }
+  .workimg7{
+    margin-top: -18pc;
+    margin-left: -8px;
+    width: 359px;
+    height: 346px;
+ }
+ .workimg8{
+    margin-left:-20pc;
+    width: 359px;
+    height: 347px;
+ }
+ .about img{
+    visibility: hidden;
+    height: 0pc;
+    width: 0pc;
+    margin: 0pc;
+    padding: 0pc;
+ }  
+ .about h1{
+   font-size: 36px;   
+ }
+.boximage1{
+    visibility: hidden;
+ }
+ .boximage2{
+    visibility: hidden;
+ }
+ .boximage3{
+    visibility: hidden;
+ }
+ .boximage4{
+    visibility: hidden;
+ }
+ .boximage5{
+    visibility: hidden;
+ }
+ .reviews{
+    margin-top: -11pc;
+    margin-left: 3pc;
+ }
+ .reviews h4{
+    margin-left: 5pc;
+ }
+ .reviews ul{
+    margin-left: 4.8pc;
+ }
+ .reviews p{
+    margin-left: -1pc;
+    padding-right: 1pc;
+ }
+ .newsletter{
+    margin-left: -9pc;
+    margin-top: 125pc;
+    height: 30pc;
+    padding-right: 8pc;
+    margin-bottom: 0pc;
+ }
+ .newsletter h1{
+    color: rgb(255, 255, 255);
+    margin-top: -150pc;
+    margin-bottom: -60pc;
+    padding-top: 3pc;
+    margin-left: -12.5pc;
+    font-size: 38px;
+    padding-right: -150pc;
+    padding-left: 1pc;
+ }
+ .newsletter p{
+  visibility: hidden; 
+   
+ }
+.newsletter button{
+    margin-left: -4.8pc;
+
+}
+ .newsletter input{
+    margin-top: 22pc;
+    padding-left: 11.5pc;
+    margin-right: 12pc;
+    margin-left: -29pc;
+ }
+ .content{
+    margin-left: -31pc;
+ }
+ .content p{
+    margin-left: -6pc;
+    padding-right: 2pc;
+ }
+ .content img{
+    margin-left: 9px;
+    width: 60px;
+ }
+}
